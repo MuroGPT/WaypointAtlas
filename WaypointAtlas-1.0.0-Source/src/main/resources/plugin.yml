@@ -1,0 +1,17 @@
+name: WaypointAtlas
+version: '1.0.0'
+main: tech.mby.atlas.WaypointAtlas
+api-version: '1.21.8'
+folia-supported: true
+author: MBY-Tech
+description: "Personal named waypoints with asynchronous teleportation"
+commands:
+  atlas:
+    description: "Personal named waypoints with asynchronous teleportation"
+    usage: "/atlas [set <name>|go <name>|delete <name>|list]"
+    permission: atlas.use
+permissions:
+  atlas.use:
+    default: true
+  atlas.admin:
+    default: op
